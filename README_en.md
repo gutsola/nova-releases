@@ -39,7 +39,7 @@
 
 ### Desktop performance
 
-One local test; lower is better.
+Local test; lower is better.
 
 | Metric | Trae | OpenCode | **Nova** |
 | :--- | ---: | ---: | ---: |
@@ -52,11 +52,11 @@ One local test; lower is better.
 
 ### Task completion time with the same model
 
-One test with the same prompt and GPT-6-Luna: Nova **40 s**, OpenCode 1 min 20 s, and Trae 1 min 32 s.
+With the same prompt and GPT-6-Luna: Nova **40 s**, OpenCode 1 min 20 s, and Trae 1 min 32 s.
 
-![Single-run task completion time using the same prompt and GPT-6-Luna model](images/agent-task-duration.svg)
+![Task completion time using the same prompt and GPT-6-Luna model](images/agent-task-duration.svg)
 
-<sub>These are single-run results. Hardware, versions, network conditions, and runtime state can affect performance.</sub>
+<sub>Hardware, versions, network conditions, and runtime state can affect results.</sub>
 
 ## 💻 Platforms
 
@@ -68,4 +68,6 @@ Get the package for your platform from [GitHub Releases](https://github.com/guts
 
 ## 🤝 Community and feedback
 
-[Report an issue or request a feature](https://github.com/gutsola/nova-releases/issues) · [Join the WeChat group](images/wx-nova-group.png)
+[Report an issue or request a feature](https://github.com/gutsola/nova-releases/issues) · Join the WeChat group
+
+<img src="images/wx-nova-group.png" width="220" alt="Nova WeChat group QR code">

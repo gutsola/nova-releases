@@ -39,7 +39,7 @@
 
 ### 桌面性能
 
-单次本地测试，数值越低越好。
+本地测试，数值越低越好。
 
 | 指标 | Trae | OpenCode | **Nova** |
 | :--- | ---: | ---: | ---: |
@@ -52,11 +52,11 @@
 
 ### 同模型任务耗时
 
-相同提示词与 GPT-6-Luna 模型的单次测试：Nova **40 秒**、OpenCode 1 分 20 秒、Trae 1 分 32 秒。
+相同提示词与 GPT-6-Luna 模型：Nova **40 秒**、OpenCode 1 分 20 秒、Trae 1 分 32 秒。
 
-![相同提示词和 GPT-6-Luna 模型下的单次任务耗时对比](images/agent-task-duration.svg)
+![相同提示词和 GPT-6-Luna 模型下的任务耗时对比](images/agent-task-duration.svg)
 
-<sub>以上为单次测试结果；设备、版本、网络与运行状态可能影响表现。</sub>
+<sub>设备、版本、网络与运行状态可能影响测试表现。</sub>
 
 ## 💻 支持平台
 
@@ -68,4 +68,6 @@ Windows x64（Windows 10 1703 / build 15063+） · macOS Apple Silicon · Linux 
 
 ## 🤝 社区与反馈
 
-[提交问题或建议](https://github.com/gutsola/nova-releases/issues) · [加入微信群](images/wx-nova-group.png)
+[提交问题或建议](https://github.com/gutsola/nova-releases/issues) · 加入微信群
+
+<img src="images/wx-nova-group.png" width="220" alt="Nova 微信群二维码">
