@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2",
-  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.2/Nova-v0.1.2-linux-x64.tar.gz",
-  "size": 22087696,
-  "sha256": "a3ba379c09803c421a5912f7983b4fd36269dda5cd7fc26050a2e390fc34c926",
-  "notes": "Nova 0.1.2",
+  "version": "0.1.3",
+  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.3/Nova-v0.1.3-linux-x64.tar.gz",
+  "size": 22090680,
+  "sha256": "acf7844967cacb1053c3e07384e642adcb3d8e713940e2733d32304af4b2d9d2",
+  "notes": "Nova 0.1.3",
   "force_update": false,
-  "published_at": "2026-12-15 05:19:15"
+  "published_at": "2026-12-15 09:19:17"
 }
