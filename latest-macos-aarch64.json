@@ -1,8 +1,9 @@
 {
-  "version": "0.1.1",
-  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.1/Nova-v0.1.1-macos-arm64.tar.gz",
-  "sha256": "45bcf1aa5fb1c1175c430ff40d1675ebd14c0b1969ee80d56ed183f022dfed57",
-  "notes": "add agents/skills support",
+  "version": "0.1.2",
+  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.2/Nova-v0.1.2-macos-arm64.tar.gz",
+  "size": 13000255,
+  "sha256": "a6f445a5ea76f6aa60fe345aea57b388e61acfb99089504f148e3200135e3172",
+  "notes": "Nova 0.1.2",
   "force_update": false,
-  "published_at": "2026-12-14 16:17:13"
+  "published_at": "2026-12-15 05:19:15"
 }

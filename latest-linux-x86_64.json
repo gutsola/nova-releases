@@ -1,8 +1,9 @@
 {
-  "version": "0.1.1",
-  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.1/Nova-v0.1.1-linux-x64.tar.gz",
-  "sha256": "dc97be7dff3b4ae08dec038f4990458bfb17466140aec9dc9e9315a3725fff52",
-  "notes": "add agents/skills support",
+  "version": "0.1.2",
+  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.2/Nova-v0.1.2-linux-x64.tar.gz",
+  "size": 22087696,
+  "sha256": "a3ba379c09803c421a5912f7983b4fd36269dda5cd7fc26050a2e390fc34c926",
+  "notes": "Nova 0.1.2",
   "force_update": false,
-  "published_at": "2026-12-14 16:17:13"
+  "published_at": "2026-12-15 05:19:15"
 }
