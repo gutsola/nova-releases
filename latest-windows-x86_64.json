@@ -1,0 +1,8 @@
+{
+  "version": "0.1.1",
+  "download_url": "https://github.com/gutsola/nova-releases/releases/download/v0.1.1/Nova-v0.1.1-windows-x64.zip",
+  "sha256": "0e303e9823ede45dfd8888f3e8d3af04525d9d53ea4aa3ea83c0d0a4f0f95614",
+  "notes": "add agents/skills support",
+  "force_update": false,
+  "published_at": "2026-12-14 16:17:13"
+}
