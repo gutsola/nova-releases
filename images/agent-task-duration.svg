@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">同一任务的 Agent 完成耗时对比</title>
+<desc id="desc">使用相同提示词和 GPT-6-Luna 模型测试，Nova 用时 40 秒，OpenCode 用时 1 分 20 秒，Trae 用时 1 分 32 秒。测试条件可能影响结果。</desc>
+<rect width="1000" height="470" rx="16" fill="#f7f9fc"/>
+<text x="48" y="58" fill="#17233b" font-family="Arial,Microsoft YaHei,sans-serif" font-size="27" font-weight="700">同一任务的 Agent 完成耗时</text>
+<text x="48" y="91" fill="#60718b" font-family="Arial,Microsoft YaHei,sans-serif" font-size="16">相同提示词 · 相同 GPT-6-Luna 模型 · 用时越短越好</text>
+<g font-family="Arial,Microsoft YaHei,sans-serif">
+<text x="60" y="172" fill="#52637b" font-size="18">Trae</text>
+<rect x="190" y="143" width="650" height="42" rx="9" fill="#e5ebf2"/>
+<rect x="190" y="143" width="650" height="42" rx="9" fill="#a9b8ca"/>
+<text x="865" y="171" fill="#25344a" font-size="19" font-weight="700">1m 32s</text>
+<text x="60" y="262" fill="#52637b" font-size="18">OpenCode</text>
+<rect x="190" y="233" width="650" height="42" rx="9" fill="#e5ebf2"/>
+<rect x="190" y="233" width="566" height="42" rx="9" fill="#758ba4"/>
+<text x="865" y="261" fill="#25344a" font-size="19" font-weight="700">1m 20s</text>
+<text x="60" y="352" fill="#087e54" font-size="18" font-weight="700">Nova</text>
+<rect x="190" y="323" width="650" height="42" rx="9" fill="#e5ebf2"/>
+<rect x="190" y="323" width="283" height="42" rx="9" fill="#16a773"/>
+<text x="865" y="351" fill="#087e54" font-size="19" font-weight="700">40s</text>
+</g>
+<text x="48" y="423" fill="#60718b" font-family="Arial,Microsoft YaHei,sans-serif" font-size="14">单次测试结果；设备、版本、网络和运行状态可能影响耗时。</text>
+</svg>

@@ -1,36 +1,71 @@
 # Nova
 
-Nova 是一款轻量、快速的桌面 AI Agent。它可以理解你的项目与工作目标，通过对话调用工具推进任务，并让关键操作保持可见、可控。
+<p align="center">
+  <strong>轻量、快速、高度灵活的桌面 AI Agent</strong><br>
+  面向真实项目工作：连接你选择的模型，用工具推进任务，并把过程与结果清晰呈现。
+</p>
 
-## 核心特征
+<p align="center">
+  <a href="README_en.md">English</a> ·
+  <a href="https://github.com/gutsola/nova-releases/releases/latest">⬇️ 下载最新版</a> ·
+  <a href="#功能亮点">✨ 功能亮点</a> ·
+  <a href="#性能实测">⚡ 性能实测</a> ·
+  <a href="#支持平台">💻 支持平台</a>
+</p>
 
-- **围绕项目工作**：按项目组织工作目录和会话，保留对话与任务上下文，方便持续处理项目工作。
-- **模型与工具协作**：连接兼容的模型服务，让 Agent 使用文件、搜索、命令和网页等工具完成任务；可配置工具审批方式。
-- **扩展能力**：支持 MCP 服务和插件，可按工作需要扩展技能与工具。
-- **办公文档处理**：内置 Office 文档能力，可读取、创建和编辑 Word（DOCX）、Excel（XLSX）与 PowerPoint（PPTX）文件。
-- **自动化任务**：配置工作区、提示词和模型，安排可重复执行的任务。
-- **轻量桌面体验**：小巧安装、快速启动，提供浅色与深色主题及中英文界面。
+## ✨ 功能亮点
 
-## 支持平台
+- ⚡ **轻快省资源**：快速启动，低内存与 CPU 占用；适合日常项目协作。
+- 🔌 **模型自由组合**：内置支持 OpenAI、Anthropic、DeepSeek、Google AI、通义千问、智谱、月之暗面、百度千帆、火山引擎、MiniMax、Mistral AI、OpenRouter 等主流厂商，也可添加自定义供应商。
+- 🧩 **灵活协议配置**：支持 OpenAI Chat Completions、OpenAI Responses API 与 Anthropic Messages；一键拉取模型列表，并可测试流式连接、查看延迟。
+- 📊 **结果可视化**：通过内联图表直观呈现数据与分析结果。
+- 🛠️ **工具与扩展**：使用文件、命令、网页等工具；支持 MCP、插件、Agent Skills 与操作审批。
+- ⏱️ **自动化与办公**：安排自动化任务，并读取、创建和编辑 DOCX、XLSX、PPTX 文件。
 
-当前发布目标：
+## 🖼️ 界面预览
 
-- Windows x64（Windows 10 1703 / build 15063 或更高版本）
-- macOS Apple Silicon（arm64）
-- Linux x64
+<table>
+  <tr>
+    <td width="50%"><img src="images/ScreenShot_nova主界面.png" alt="Nova 主界面"><br><sub>项目工作区与 Agent 对话</sub></td>
+    <td width="50%"><img src="images/ScreenShot_nova可视化演示.png" alt="Nova 可视化演示"><br><sub>内联图表与数据可视化</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/ScreenShot_nova模型设置页.png" alt="Nova 模型设置"><br><sub>多供应商与模型配置</sub></td>
+    <td width="50%"><img src="images/ScreenShot_nova自动化.png" alt="Nova 自动化"><br><sub>自动化任务管理</sub></td>
+  </tr>
+</table>
 
-具体系统依赖与兼容范围以各版本发布说明为准。
+## ⚡ 性能实测
 
-## 下载
+### 桌面性能
 
-前往 [GitHub Releases](https://github.com/gutsola/nova-releases/releases/latest) 下载最新版本，并选择适合你系统的安装包。
+单次本地测试，数值越低越好。
 
-## 加入微信群
+| 指标 | Trae | OpenCode | **Nova** |
+| :--- | ---: | ---: | ---: |
+| 启动时间 | 5.4 s | 6.2 s | **0.6 s** |
+| 运行时内存 | 1,230 MB | 480 MB | **87 MB** |
+| 运行时 CPU | 5% | 0.5% | **0.1%** |
+| 安装包大小 | 460 MB | 265 MB | **28 MB** |
 
-扫码加入 Nova 微信群。微信群二维码有效期为 7 天，过期后请联系群成员获取最新二维码。
+![Nova、Trae 与 OpenCode 桌面性能对比](images/performance-comparison.svg)
 
-[<img src="images/wx-nova-group.png" width="220" alt="Nova 微信群二维码">](images/wx-nova-group.png)
+### 同模型任务耗时
 
-## 反馈与贡献
+相同提示词与 GPT-6-Luna 模型的单次测试：Nova **40 秒**、OpenCode 1 分 20 秒、Trae 1 分 32 秒。
 
-欢迎通过 [Nova 发布仓库](https://github.com/gutsola/nova-releases) 提交问题反馈和功能建议。
+![相同提示词和 GPT-6-Luna 模型下的单次任务耗时对比](images/agent-task-duration.svg)
+
+<sub>以上为单次测试结果；设备、版本、网络与运行状态可能影响表现。</sub>
+
+## 💻 支持平台
+
+Windows x64（Windows 10 1703 / build 15063+） · macOS Apple Silicon · Linux x64
+
+## ⬇️ 下载
+
+前往 [GitHub Releases](https://github.com/gutsola/nova-releases/releases) 获取适用于你平台的版本。
+
+## 🤝 社区与反馈
+
+[提交问题或建议](https://github.com/gutsola/nova-releases/issues) · [加入微信群](images/wx-nova-group.png)
